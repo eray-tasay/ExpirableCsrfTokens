@@ -1,0 +1,2 @@
+curl localhost:8080/hello
+curl -XPOST -H "X-CSRF-TOKEN:22c47184-9874-46f5-86bb-29e6e6d32a5e" localhost:8080/hello
